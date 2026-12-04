@@ -1,5 +1,8 @@
 node_modules/
 .DS_Store
 
+# Local reference artwork. Not part of the app.
+docs/
+
 # Local Cursor rules. Not part of the app.
 .cursor/

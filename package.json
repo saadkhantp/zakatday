@@ -9,6 +9,7 @@
     "build:js": "node ./scripts/build-app.cjs",
     "build:html": "node ./scripts/build-html.cjs",
     "build": "npm run build:js && npm run build:html && npm run build:css",
+    "build:icons": "node ./scripts/build-icons.mjs",
     "test:engine": "node ./scripts/test-zakat-engine.cjs",
     "test:css": "node ./scripts/check-css-coverage.cjs",
     "test:audit": "node ./scripts/audit.cjs",
@@ -16,12 +17,16 @@
     "test": "npm run build && npm run test:engine && npm run test:css && npm run test:audit && npm run test:smoke"
   },
   "devDependencies": {
+    "@resvg/resvg-js": "^2.6.2",
     "autoprefixer": "^10.4.20",
     "cssnano": "^8.0.1",
+    "fontkit": "^3.0.0",
+    "png-to-ico": "^3.0.2",
     "postcss": "^8.4.49",
     "postcss-cli": "^11.0.1",
     "postcss-import": "^16.1.0",
     "puppeteer-core": "^25.18.1",
+    "sharp": "^0.35.6",
     "tailwindcss": "^3.4.19",
     "tailwindcss-animate": "^1.0.7"
   }

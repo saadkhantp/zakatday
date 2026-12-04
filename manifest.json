@@ -1,5 +1,5 @@
 {
-  "name": "ZakatDay: Private Global Zakat Calculator",
+  "name": "ZakatDay",
   "short_name": "ZakatDay",
   "description": "Simple, private global Zakat calculator with live gold, silver, and currency rates.",
   "icons": [
@@ -16,7 +16,7 @@
       "purpose": "any"
     },
     {
-      "src": "/assets/icons/icon-maskable-512.png",
+      "src": "/assets/icons/icon-512-maskable.png",
       "sizes": "512x512",
       "type": "image/png",
       "purpose": "maskable"
@@ -25,8 +25,8 @@
   "start_url": "/",
   "scope": "/",
   "display": "standalone",
-  "background_color": "#f8fafc",
-  "theme_color": "#008ac8",
+  "background_color": "#FFF9EF",
+  "theme_color": "#010517",
   "lang": "en",
   "dir": "ltr",
   "categories": ["finance", "productivity"]

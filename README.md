@@ -42,10 +42,10 @@ Live at **https://www.zakatday.cc**.
 | `src/styles/tailwind-entry.css` | Tailwind entry point + component classes |
 | `dist/app.css` | Built stylesheet (committed, served as-is) |
 | `manifest.json` | PWA manifest (root-absolute icon paths) |
-| `assets/icons/` | ZD tile: favicons, Apple touch icon, 192/512 PWA icons, `app-icon.svg` |
+| `assets/icons/` | Cupped-hands tile: favicons, Apple touch icon, 192/512 PWA icons |
 | `assets/og/` | `og-image.png` (1200×630) and `twitter-card.png` |
-| `assets/brand/` | Mulish wordmark: `logo-wordmark.svg`, `logo-wordmark-dark.svg`, PNGs, and `logo.svg` |
-| `favicon.ico`, `favicon.svg` | ZD favicon, served from the site root |
+| `assets/brand/` | Mulish wordmark (`logo-wordmark.svg`, `logo-wordmark-dark.svg`, PNGs), transparent mark `logo.svg` / `logo-512.png`, and `source/` artwork |
+| `favicon.ico`, `favicon.svg` | Cupped-hands favicon, served from the site root |
 
 ### Asset & manifest wiring
 
@@ -58,15 +58,15 @@ artwork can be dropped in without touching markup:
 | `rel="icon"` (fallback) | `/favicon.ico`, `/favicon.svg` |
 | `rel="icon"` (sized) | `/assets/icons/favicon-32x32.png`, `/assets/icons/favicon-16x16.png` |
 | `rel="apple-touch-icon"` | `/assets/icons/apple-touch-icon.png` (180×180) |
-| Manifest icons | `/assets/icons/icon-192.png`, `/assets/icons/icon-512.png`, `/assets/icons/icon-maskable-512.png` |
+| Manifest icons | `/assets/icons/icon-192.png`, `/assets/icons/icon-512.png`, `/assets/icons/icon-512-maskable.png` |
 | `og:image` / JSON-LD image | `/assets/og/og-image.png` (1200×630) |
 | `twitter:image` | `/assets/og/twitter-card.png` |
-| JSON-LD publisher logo | `/assets/brand/logo.svg` (same art as `logo-wordmark.svg`) |
+| JSON-LD publisher logo | `/assets/brand/logo.svg` (transparent cupped-hands mark, 512×512) |
 
 The header (`.brand-logo-slot`) uses the Mulish wordmark: blue “Zakat” and slate
 “Day” on light, white “Day” in dark mode. The receipt uses the light wordmark.
-`icon-512-maskable.png` is the same image as `icon-maskable-512.png`, which is
-the path the manifest already uses. `test:smoke` still stubs a brand path only
+`npm run build:icons` rebuilds the favicon, PWA icons, logo mark, and social
+images from `assets/brand/source/`. `test:smoke` still stubs a brand path only
 when that file is missing. The old `zakat-day-logo-*.png` and `og-zakatday.jpg`
 files are no longer referenced.
 
@@ -76,6 +76,7 @@ files are no longer referenced.
 npm install          # once
 npm run watch:css    # rebuild dist/app.css on change
 npm run build        # build app.js + HTML + CSS
+npm run build:icons  # rebuild favicons, PWA icons, and social images
 npm test             # build, engine tests, CSS coverage, audit, browser smoke test
 ```
 

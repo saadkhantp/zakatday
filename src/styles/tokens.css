@@ -2,9 +2,9 @@
    Palette entries are RGB channels so Tailwind opacity modifiers keep working:
    rgb(var(--slate-900) / <alpha-value>).
 
-   Two files cannot read CSS variables, so they repeat token values:
+   The page chrome cannot read CSS variables, so it repeats token values:
    - <meta name="theme-color"> fallbacks: --chrome-light (#f8fafc), --chrome-dark (#020617)
-   - manifest.json background_color: --chrome-light; theme_color: --brand-blue-deep (#008ac8)
+   manifest.json uses the icon colors instead: background_color #FFF9EF, theme_color #010517.
    theme-init.js replaces the meta tags from the tokens before paint. */
 
 :root {
