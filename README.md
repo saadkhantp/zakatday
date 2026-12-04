@@ -44,7 +44,7 @@ Live at **https://www.zakatday.cc**.
 | `manifest.json` | PWA manifest (root-absolute icon paths) |
 | `assets/icons/` | Cupped-hands tile: favicons, Apple touch icon, 192/512 PWA icons |
 | `assets/og/` | `og-image.png` (1200×630) and `twitter-card.png` |
-| `assets/brand/` | Mulish wordmark (`logo-wordmark.svg`, `logo-wordmark-dark.svg`, PNGs), transparent mark `logo.svg` / `logo-512.png`, and `source/` artwork |
+| `assets/brand/` | Mulish wordmark (`logo-wordmark.svg`, `logo-wordmark-dark.svg`), transparent mark `logo.svg` / `logo-512.png`, and `source/` artwork |
 | `favicon.ico`, `favicon.svg` | Cupped-hands favicon, served from the site root |
 
 ### Asset & manifest wiring
@@ -67,8 +67,7 @@ The header (`.brand-logo-slot`) uses the Mulish wordmark: blue “Zakat” and s
 “Day” on light, white “Day” in dark mode. The receipt uses the light wordmark.
 `npm run build:icons` rebuilds the favicon, PWA icons, logo mark, and social
 images from `assets/brand/source/`. `test:smoke` still stubs a brand path only
-when that file is missing. The old `zakat-day-logo-*.png` and `og-zakatday.jpg`
-files are no longer referenced.
+when that file is missing.
 
 ## Development
 
